@@ -12,14 +12,14 @@ WHERE nome = 'Gustavo Reis';
 
 | nome | experiencia | ponto_forte | objetivo |
 |------|-------------|-------------|----------|
-| Gustavo Reis | 3 anos com dados reais de ERP | SQL (Gold 5★) e comunicação com cliente | Engenheiro de Machine Learning |
+| Gustavo Reis | 3 anos com dados reais de ERP | SQL (Gold 5★) e perfil comunicador + analista | Engenheiro de Machine Learning |
 
 ## 💪 O que eu posso fazer
 
 - Escrever SQL para investigar e corrigir dados em bases reais (MySQL e Firebird), com medalha de ouro 5★ no [HackerRank](https://www.hackerrank.com/profile/guguxreis)
 - Programar em Python com orientação a objetos: herança, classes abstratas e o padrão Strategy
 - Resolver problemas com estruturas de dados e algoritmos, como árvores, pilhas, heaps e Dijkstra
-- Explicar um problema técnico para quem não é da área, coisa que fiz com clientes por 3 anos
+- Trabalhar em equipe com um perfil de comunicador e analista: investigar o problema nos dados, organizar as demandas em Kanban e levar ao time de desenvolvimento o diagnóstico pronto para corrigir na raiz
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
