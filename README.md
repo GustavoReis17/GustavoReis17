@@ -1,30 +1,57 @@
-# 🐍 Aprendendo Python & IA 🤖
-<h3>👋 Olá! Eu sou o Gustavo!</h3>
+# Muito prazer, eu sou o Gustavo 👋
+
+Trabalho há **3+ anos com dados e SQL** no suporte de sistemas ERP para varejo, atacado e postos de combustível, investigando inconsistências em bancos **MySQL** e **Firebird** e explicando a solução para o cliente.
+Hoje estou em **transição para Engenharia de Machine Learning**, estudando todos os dias e registrando a jornada aqui.
+
+🎓 Cursando **Jogos Digitais** pela Estácio.
+
+### 💪 O que eu posso fazer?
+
 <p>
-  🎓 Cursando <strong>Jogos Digitais</strong> pela Estácio.
-  <br>
-  🐍 Focado em Python, Inteligência Artificial e desenvolvimento de software.
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Firebird-F40F02?style=flat-square&logo=firebird&logoColor=white" alt="Firebird"/>
+  <img src="https://img.shields.io/badge/ERP-555555?style=flat-square" alt="ERP"/>
+  <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white" alt="PyCharm"/>
+  <img src="https://img.shields.io/badge/POO-6A1B9A?style=flat-square" alt="Programação Orientada a Objetos"/>
+  <img src="https://img.shields.io/badge/Estruturas_de_Dados_&_Algoritmos-00897B?style=flat-square" alt="Estruturas de Dados e Algoritmos"/>
 </p>
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=GustavoReis17.GustavoReis17)
+<a href="https://www.hackerrank.com/profile/guguxreis">
+  <img src="https://img.shields.io/badge/HackerRank-SQL_Gold_5★-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank SQL Gold 5 estrelas"/>
+</a>
+
+### 📚 O que eu estou aprendendo?
+
 <p>
-  <img src="https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white&v=1" alt="Scikit-learn"/>
-  
-  <img src="https://img.shields.io/badge/Inteligência_Artificial-5A00B3.svg?style=for-the-badge" alt="Inteligência Artificial"/>
-  <img src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
 </p>
+
+### 🚀 O que eu estou fazendo?
+
+- Organizando meus estudos de Python, Orientação a Objetos e estruturas de dados aqui no GitHub
+- Resolvendo o plano **SQL 50** do LeetCode
+- Estudando Python profissional: ambientes virtuais, Git e boas práticas
+
+### ⭐ O que eu quero fazer?
+
+- [ ] Treinar e avaliar modelos de Machine Learning com scikit-learn
+- [ ] Colocar um modelo em produção com FastAPI e Docker
+- [ ] Construir aplicações com LLMs e Hugging Face
+
+### 👋 Como falar comigo?
+
 <p>
-  <img src="https://img.shields.io/badge/Inglês-0078D4.svg?style=for-the-badge" alt="Inglês"/>
+  <a href="https://www.linkedin.com/in/gustavo-reis-2b2694270/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/guguxreis">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+  </a>
 </p>
-Especialista em Suporte TI com Firebird/MySQL 📊... e agora fascinado pelo poder da Inteligência Artificial! Decidi embarcar em uma jornada pública para me tornar um especialista em IA/ML. Este é o log da minha transformação. Siga para acompanhar cada passo da minha evolução nesse mundo empolgante com Python e Inteligência Artificial! Aqui postarei todos os exercícios feitos no curso de Python do Gustavo Guanabara.🤖
-<h3>Minhas estatísticas do GitHub:</h3>
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=GustavoReis17&theme=dark&border_radius=5&locale=pt_BR)](https://git.io/streak-stats)
-
-
-
