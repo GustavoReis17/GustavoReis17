@@ -47,7 +47,7 @@ Quero ser Engenheiro de Machine Learning: treinar um modelo e colocá-lo para fu
 
 - [x] Python, orientação a objetos e algoritmos
 - [x] SQL avançado
-- [ ] Ambiente profissional com venv, Git e GitHub
+- [x] Ambiente profissional com venv, Git e GitHub
 - [ ] Análise de dados com Pandas e NumPy
 - [ ] Modelos de Machine Learning com scikit-learn
 - [ ] Um modelo meu em produção com FastAPI e Docker
