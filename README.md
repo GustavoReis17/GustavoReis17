@@ -18,6 +18,7 @@ WHERE nome = 'Gustavo Reis';
 
 - Escrever SQL para investigar e corrigir dados em bases reais (MySQL e Firebird), com medalha de ouro 5★ no [HackerRank](https://www.hackerrank.com/profile/guguxreis)
 - Programar em Python com orientação a objetos: herança, classes abstratas e o padrão Strategy
+- Usar recursos intermediários do Python, como `itertools`, `functools`, lambda e expressões regulares ([desafios](https://github.com/GustavoReis17/Python-Curso-em-video/tree/main/Exercicios%20Python%20Intermediario))
 - Resolver problemas com estruturas de dados e algoritmos, como árvores, pilhas, heaps e Dijkstra
 - Trabalhar em equipe com um perfil de comunicador e analista: investigar o problema nos dados, organizar as demandas em Kanban e levar ao time de desenvolvimento o diagnóstico pronto para corrigir na raiz
 
@@ -46,6 +47,7 @@ Estudo todos os dias, e cada curso concluído vira um projeto aqui no GitHub.
 Quero ser Engenheiro de Machine Learning: treinar um modelo e colocá-lo para funcionar de verdade, como um serviço que outras pessoas usam. O caminho até lá:
 
 - [x] Python, orientação a objetos e algoritmos
+- [x] Python intermediário (Asimov Academy, dezembro de 2026)
 - [x] SQL avançado
 - [x] Ambiente profissional com venv, Git e GitHub
 - [ ] Análise de dados com Pandas e NumPy
